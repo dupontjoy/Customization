@@ -126,29 +126,11 @@ xcopy "%BackupDir%\..\..\..\IDM\!)选项配置.reg" "%SyncDir%\Customization\Softwar
 ::xcopy "%BackupDir%\..\..\Software\ImageGlass\igconfig.json" "%SyncDir%\Customization\Software\ImageGlass\" /y
 ::xcopy "%BackupDir%\..\..\Software\ImageGlass\updateImageGlass.cmd" "%SyncDir%\Customization\Software\ImageGlass\" /y
 
-:imFile
-::xcopy "C:\Users\%USERNAME%\AppData\Roaming\imFile\user.json" "%SyncDir%\Customization\Software\imFile\" /y
-::xcopy "C:\Users\%USERNAME%\AppData\Roaming\imFile\system.json" "%SyncDir%\Customization\Software\imFile\" /y
-
 :karing
 ::robocopy "C:\Users\%USERNAME%\AppData\Roaming\karing\karing" "%SyncDir%\PSoftware\karing\karing" /MIR /ZB /R:3 /W:5
 
 :licalender
 xcopy "C:\Users\%USERNAME%\AppData\Roaming\pro.softsoft.li-calendar\liConfig.json" "%SyncDir%\Customization\Software\licalender\" /y
-
-:listary5
-::備份Listary5設置
-xcopy "%BackupDir%\..\..\Software\Listary5\UserData\CopyFileName.vbs" "%SyncDir%\Customization\Software\Listary\Listary5\" /y
-xcopy "%BackupDir%\..\..\Software\Listary5\UserData\Preferences.json" "%SyncDir%\Customization\Software\Listary\Listary5\" /y
-xcopy "%BackupDir%\..\..\Software\Listary5\UserData\RunListary5.cmd" "%SyncDir%\Customization\Software\Listary\Listary5\" /y
-
-:listary6
-::備份Listary6設置
-xcopy "%BackupDir%\..\..\Software\Listary6\DataFolderRedirection.txt" "%SyncDir%\Customization\Software\Listary\Listary6\" /y
-xcopy "%BackupDir%\..\..\Software\Listary6\UserProfile\Settings\CopyFileName.vbs" "%SyncDir%\Customization\Software\Listary\Listary6\UserProfile\Settings\" /y
-xcopy "%BackupDir%\..\..\Software\Listary6\UserProfile\Settings\Preferences.json" "%SyncDir%\Customization\Software\Listary\Listary6\UserProfile\Settings\" /y
-xcopy "%BackupDir%\..\..\Software\Listary6\UserProfile\Settings\Runlistary7.cmd" "%SyncDir%\Customization\Software\Listary\Listary6\UserProfile\Settings\" /y
-
 
 :listary7
 ::備份Listary7設置

@@ -1101,10 +1101,10 @@ env2=value2</edtAppEnv>
 		<HasEndDateTime>0</HasEndDateTime>
 		<SchType>10</SchType>
 		<StartDateTime>2024-12-26 07:00:00</StartDateTime>
-		<EndDateTime>2026-11-25 17:55:12</EndDateTime>
-		<NextRunDateTime>2036-11-23 07:16:16</NextRunDateTime>
+		<EndDateTime>2026-11-29 11:50:24</EndDateTime>
+		<NextRunDateTime>2126-11-06 08:39:19</NextRunDateTime>
 		<NextRunTime>下次启动后</NextRunTime>
-		<LastRunTime>2026-11-26 07:15:06</LastRunTime>
+		<LastRunTime>2026-11-30 08:39:19</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -1345,9 +1345,10 @@ env2=value2</edtAppEnv>
 					<cmbMouseClickType>0</cmbMouseClickType>
 					<cmbMouseClickType_text>经典(显示移动轨迹)</cmbMouseClickType_text>
 					<cmbMouseClick_text>左键</cmbMouseClick_text>
-					<edtMouseClickX>1320</edtMouseClickX>
-					<edtMouseClickY>168</edtMouseClickY>
+					<edtMouseClickX>1869</edtMouseClickX>
+					<edtMouseClickY>336</edtMouseClickY>
 					<edtMouseClicklTimes>1</edtMouseClicklTimes>
+					<edtTaskName>licalender收起</edtTaskName>
 					<edtTaskSubName>licalender收起</edtTaskSubName>
 				</Param>
 				<Name>licalender收起</Name>
@@ -1446,7 +1447,7 @@ env2=value2</edtAppEnv>
 					<cmbEcecType_text>同步</cmbEcecType_text>
 					<cmbHotkey>0</cmbHotkey>
 					<edtTaskName>设置系统音量</edtTaskName>
-					<edtVolSet>30</edtVolSet>
+					<edtVolSet>25</edtVolSet>
 					<edtVolSet.max>100</edtVolSet.max>
 					<edtVolSet.min>1</edtVolSet.min>
 					<optPlaySnd>0</optPlaySnd>
@@ -1470,9 +1471,9 @@ env2=value2</edtAppEnv>
 		<SchType>3</SchType>
 		<StartDateTime>2024-12-26 10:00:00</StartDateTime>
 		<EndDateTime>2026-11-07 10:42:08</EndDateTime>
-		<NextRunDateTime>2026-11-28 10:00:00</NextRunDateTime>
-		<NextRunTime>2026-11-28 10:00:00</NextRunTime>
-		<LastRunTime>2026-11-21 10:00:00</LastRunTime>
+		<NextRunDateTime>2026-12-05 10:00:00</NextRunDateTime>
+		<NextRunTime>2026-12-05 10:00:00</NextRunTime>
+		<LastRunTime>2026-11-28 10:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -2438,9 +2439,9 @@ env2=value2</edtAppEnv>
 		<SchType>3</SchType>
 		<StartDateTime>2025-05-28 11:00:00</StartDateTime>
 		<EndDateTime>2026-09-05 10:37:52</EndDateTime>
-		<NextRunDateTime>2026-11-28 11:00:00</NextRunDateTime>
-		<NextRunTime>2026-11-28 11:00:00</NextRunTime>
-		<LastRunTime>2026-11-21 11:00:00</LastRunTime>
+		<NextRunDateTime>2026-12-05 11:00:00</NextRunDateTime>
+		<NextRunTime>2026-12-05 11:00:00</NextRunTime>
+		<LastRunTime>2026-11-28 11:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -2654,9 +2655,9 @@ env2=value2</edtAppEnv>
 		<SchType>2</SchType>
 		<StartDateTime>2026-06-07 21:00:00</StartDateTime>
 		<EndDateTime>2026-11-26 14:32:32</EndDateTime>
-		<NextRunDateTime>2026-11-26 21:00:00</NextRunDateTime>
-		<NextRunTime>2026-11-26 21:00:00</NextRunTime>
-		<LastRunTime>2026-11-25 21:00:00</LastRunTime>
+		<NextRunDateTime>2026-11-30 21:00:00</NextRunDateTime>
+		<NextRunTime>2026-11-30 21:00:00</NextRunTime>
+		<LastRunTime>2026-11-29 21:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -3376,9 +3377,9 @@ env2=value2</edtAppEnv>
 		<SchType>2</SchType>
 		<StartDateTime>2026-01-19 22:00:00</StartDateTime>
 		<EndDateTime>2026-08-19 13:45:36</EndDateTime>
-		<NextRunDateTime>2026-11-26 22:00:00</NextRunDateTime>
-		<NextRunTime>2026-11-26 22:00:00</NextRunTime>
-		<LastRunTime>2026-11-25 22:00:00</LastRunTime>
+		<NextRunDateTime>2026-11-30 22:00:00</NextRunDateTime>
+		<NextRunTime>2026-11-30 22:00:00</NextRunTime>
+		<LastRunTime>2026-11-29 22:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>

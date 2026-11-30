@@ -15,9 +15,6 @@ cd ..\..\..\Software
 :run
 
 :listary
-::Listary5代
-::start  "" "%cd%\Listary5\UserData\Runlistary5.cmd"
-
 ::Listary7代
 ::需要获取完整路径才行
 set "listary7_dir=%cd%\Listary7"

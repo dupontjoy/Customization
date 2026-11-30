@@ -16,7 +16,7 @@ cd ..\..\
 ::终止一些进程
 taskkill /f /t /im Listary*
 
-::ListaryService.exe注册为系统服务
+::ListaryService.exe注册为系统服务，才能拉起两个HookHost.exe
 sc create "ListaryServiceV3" binPath= "\"%cd%\ListaryService.exe\"" start= auto
 
 echo 正在启动 ListaryServiceV3 服务...
