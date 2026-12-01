@@ -1102,9 +1102,9 @@ env2=value2</edtAppEnv>
 		<SchType>10</SchType>
 		<StartDateTime>2024-12-26 07:00:00</StartDateTime>
 		<EndDateTime>2026-11-29 11:50:24</EndDateTime>
-		<NextRunDateTime>2126-11-06 08:39:19</NextRunDateTime>
+		<NextRunDateTime>2036-11-28 14:27:26</NextRunDateTime>
 		<NextRunTime>下次启动后</NextRunTime>
-		<LastRunTime>2026-11-30 08:39:19</LastRunTime>
+		<LastRunTime>2026-12-01 07:57:22</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -1447,7 +1447,7 @@ env2=value2</edtAppEnv>
 					<cmbEcecType_text>同步</cmbEcecType_text>
 					<cmbHotkey>0</cmbHotkey>
 					<edtTaskName>设置系统音量</edtTaskName>
-					<edtVolSet>25</edtVolSet>
+					<edtVolSet>20</edtVolSet>
 					<edtVolSet.max>100</edtVolSet.max>
 					<edtVolSet.min>1</edtVolSet.min>
 					<optPlaySnd>0</optPlaySnd>
@@ -2655,9 +2655,9 @@ env2=value2</edtAppEnv>
 		<SchType>2</SchType>
 		<StartDateTime>2026-06-07 21:00:00</StartDateTime>
 		<EndDateTime>2026-11-26 14:32:32</EndDateTime>
-		<NextRunDateTime>2026-11-30 21:00:00</NextRunDateTime>
-		<NextRunTime>2026-11-30 21:00:00</NextRunTime>
-		<LastRunTime>2026-11-29 21:00:00</LastRunTime>
+		<NextRunDateTime>2026-12-01 21:00:00</NextRunDateTime>
+		<NextRunTime>2026-12-01 21:00:00</NextRunTime>
+		<LastRunTime>2026-11-30 21:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -3377,9 +3377,9 @@ env2=value2</edtAppEnv>
 		<SchType>2</SchType>
 		<StartDateTime>2026-01-19 22:00:00</StartDateTime>
 		<EndDateTime>2026-08-19 13:45:36</EndDateTime>
-		<NextRunDateTime>2026-11-30 22:00:00</NextRunDateTime>
-		<NextRunTime>2026-11-30 22:00:00</NextRunTime>
-		<LastRunTime>2026-11-29 22:00:00</LastRunTime>
+		<NextRunDateTime>2026-12-01 22:00:00</NextRunDateTime>
+		<NextRunTime>2026-12-01 22:00:00</NextRunTime>
+		<LastRunTime>2026-11-30 22:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>

@@ -1,4 +1,4 @@
-::2025.06.04
+::2026.11.30
 
 @echo off
 title 一键下载lx music音源
@@ -31,8 +31,10 @@ echo. [下载] flower音源
 %Curl_Download% -o "%cd%\flower.js" %GH_PROXY%https://github.com/pdone/lx-music-source/raw/refs/heads/main/flower/latest.js
 echo. [下载] grass音源
 %Curl_Download% -o "%cd%\grass.js" %GH_PROXY%https://github.com/pdone/lx-music-source/raw/refs/heads/main/grass/latest.js
-echo. [下载] lx音源
-%Curl_Download% -o "%cd%\lx.js" %GH_PROXY%https://github.com/pdone/lx-music-source/raw/refs/heads/main/lx/latest.js
+echo. [下载] 星海音源
+%Curl_Download% -o "%cd%\xinghai.js" %GH_PROXY%https://github.com/pdone/lx-music-source/raw/refs/heads/main/xinghai/latest.js
+echo. [下载] 轻量音源
+%Curl_Download% -o "%cd%\qingliang.js" %GH_PROXY%https://github.com/pdone/lx-music-source/raw/refs/heads/main/qingliang/latest.js
 
 goto :eof
 
