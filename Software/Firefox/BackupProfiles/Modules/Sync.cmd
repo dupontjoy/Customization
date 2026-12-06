@@ -101,6 +101,8 @@ robocopy "%BackupDir%\..\BackupProfiles" "%SyncDir%\Customization\Software\Firef
 robocopy "%BackupDir%\..\..\..\foobar2000\profile\foobox\config" "%SyncDir%\Customization\Software\foobar2000\profile\foobox\config" /MIR /ZB /R:3 /W:5
 robocopy "%BackupDir%\..\..\..\foobar2000\profile\playlists-v2.0" "%SyncDir%\Customization\Software\foobar2000\profile\playlists-v2.0" /MIR /ZB /R:3 /W:5
 xcopy "%BackupDir%\..\..\..\foobar2000\profile\config.sqlite" "%SyncDir%\Customization\Software\foobar2000\profile\" /y
+xcopy "%BackupDir%\..\..\..\foobar2000\profile\metadb.sqlite" "%SyncDir%\Customization\Software\foobar2000\profile\" /y
+xcopy "%BackupDir%\..\..\..\foobar2000\profile\theme.fth" "%SyncDir%\Customization\Software\foobar2000\profile\" /y
 
 :GitExtensions
 xcopy "%BackupDir%\..\..\..\GitExtensions\GitExtensions.settings" "%SyncDir%\Customization\Software\GitExtensions\" /y

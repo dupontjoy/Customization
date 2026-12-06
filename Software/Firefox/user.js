@@ -48,6 +48,7 @@ user_pref("browser.ai.control.sidebarChatbot", "blocked");
 user_pref("browser.ai.control.smartTabGroups", "blocked");
 user_pref("browser.ai.control.translations", "blocked");
 
+
 //*==========标签相关==========*//
 user_pref("browser.tabs.groups.enabled", false);//禁用标签分组功能
 user_pref("browser.tabs.splitView.enabled", false);//禁用分屏功能

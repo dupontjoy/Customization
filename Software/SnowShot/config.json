@@ -82,6 +82,22 @@
             "stroke_style": 0,
             "stroke_width": 2
         },
+        "arrow_text_style": {
+            "color": "#f5222dff",
+            "corner_radii": {
+                "bottom_left": 6,
+                "bottom_right": 6,
+                "top_left": 6,
+                "top_right": 6
+            },
+            "fill": "#ffffff00",
+            "fill_style": 2,
+            "font_family": "",
+            "font_size": 30,
+            "opacity": 1,
+            "stroke": "#ffccc7ff",
+            "stroke_width": 0
+        },
         "automatic_selection_excluded_tools": [
             "free-draw",
             "pen-filter",
@@ -197,6 +213,26 @@
             "stroke_width": 0
         },
         "remember_last_used_tool": false,
+        "serial_number_arrow_style": {
+            "arrow_ratio": 1,
+            "arrow_type": 1,
+            "corner_radii": {
+                "bottom_left": 6,
+                "bottom_right": 6,
+                "top_left": 6,
+                "top_right": 6
+            },
+            "end_arrowhead": 1,
+            "fill": "#ffffff00",
+            "fill_style": 2,
+            "highlight_shape": 0,
+            "opacity": 1,
+            "shape": 0,
+            "start_arrowhead": 0,
+            "stroke": "#f5222dff",
+            "stroke_style": 0,
+            "stroke_width": 2
+        },
         "serial_number_style": {
             "color": "#f5222dff",
             "fill": "#ffffff00",
@@ -207,6 +243,24 @@
             "stroke_style": 0,
             "stroke_width": 2,
             "type": 0
+        },
+        "serial_number_text_style": {
+            "color": "#f5222dff",
+            "corner_radii": {
+                "bottom_left": 6,
+                "bottom_right": 6,
+                "top_left": 6,
+                "top_right": 6
+            },
+            "fill": "#ffffff00",
+            "fill_style": 2,
+            "font_family": "",
+            "font_size": 30,
+            "horizontal_align": 0,
+            "opacity": 1,
+            "stroke": "#ffccc7ff",
+            "stroke_width": 0,
+            "vertical_align": 1
         },
         "shape_style": {
             "arrow_ratio": 1,
@@ -228,8 +282,42 @@
             "stroke_style": 0,
             "stroke_width": 2
         },
+        "shape_text_style": {
+            "color": "#f5222dff",
+            "corner_radii": {
+                "bottom_left": 6,
+                "bottom_right": 6,
+                "top_left": 6,
+                "top_right": 6
+            },
+            "fill": "#ffffff00",
+            "fill_style": 2,
+            "font_family": "",
+            "font_size": 30,
+            "horizontal_align": 0,
+            "opacity": 1,
+            "stroke": "#ffccc7ff",
+            "stroke_width": 0,
+            "vertical_align": 1
+        },
         "shared_tool_color": "",
         "speech_bubble_style": {
+        },
+        "speech_bubble_text_style": {
+            "color": "#f5222dff",
+            "corner_radii": {
+                "bottom_left": 6,
+                "bottom_right": 6,
+                "top_left": 6,
+                "top_right": 6
+            },
+            "fill": "#ffffff00",
+            "fill_style": 2,
+            "font_family": "",
+            "font_size": 30,
+            "opacity": 1,
+            "stroke": "#ffccc7ff",
+            "stroke_width": 0
         },
         "spotlight_style": {
             "color": "#000000ff",
@@ -418,7 +506,26 @@
                 "global-canvas",
                 "stitch-selected-images",
                 "split-selected-images",
-                "edit-selected-images"
+                "edit-selected-images",
+                "global_shortcuts/screenshot_copy",
+                "global_shortcuts/screenshot_full_screen",
+                "global_shortcuts/screenshot_focused_window",
+                "global_shortcuts/screen_record_copy",
+                "global_shortcuts/open_screen_recording_folder",
+                "global_shortcuts/pin_clipboard_content",
+                "global_shortcuts/translate_selected_text",
+                "global_shortcuts/pin_selected_files",
+                "global_shortcuts/restore_last_closed_windows",
+                "global_shortcuts/toggle_global_hotkeys",
+                "global_shortcuts/toggle_disable_on_focused_fullscreen_window",
+                "global_shortcuts/open_pin_to_screen_management",
+                "global_shortcuts/switch_window_group",
+                "global_shortcuts/screenshot_quick_save",
+                "global_shortcuts/hide_show_all_windows",
+                "global_shortcuts/screenshot_ocr_copy",
+                "global_shortcuts/toggle_global_mouse",
+                "global_shortcuts/compress_selected_images",
+                "global_shortcuts/screenshot_pin_window_to_screen"
             ],
             "positions": [
                 [
@@ -447,6 +554,8 @@
         }
     },
     "global_mouse": {
+        "radial_menu": {
+        },
         "screen_recording": {
         },
         "screenshot": {
@@ -500,6 +609,8 @@
             }
         ],
         "pin_selected_files": [
+        ],
+        "radial_menu": [
         ],
         "restore_last_closed_windows": [
             {
@@ -571,7 +682,9 @@
             "y": 13
         },
         "pinned_window_management_page_size": 10,
+        "pinned_window_management_view_mode": "list",
         "screenshot_history_page_size": 10,
+        "screenshot_history_view_mode": "list",
         "sidebar_collapsed": false,
         "skin_blur_level": 0,
         "skin_display_mode": "overlay",
@@ -583,6 +696,7 @@
         "theme_primary_color": "#1677FFFF",
         "toolbar_skin_path": "",
         "toolbar_skin_position": "center",
+        "translation_text_font_size": 0,
         "translation_window_geometry": {
         },
         "translation_window_size": {
@@ -620,6 +734,7 @@
                     "separator"
                 ],
                 [
+                    "image-editing",
                     "upload-to-cloud",
                     "print",
                     "quick-save",
@@ -640,11 +755,15 @@
         "automatic_text_recognition": true,
         "border_active_color": "#69B1FFFF",
         "border_color": "#DBDBDBFF",
+        "border_width": 1,
         "confirm_before_closing_window": false,
         "confirm_before_destroying_window": true,
         "double_click_action": "thumbnail_mode",
         "duplicate_content_action": "shake_window",
         "exit_annotation_mode_before_closing": false,
+        "ignore_image_processing_on_export": [
+        ],
+        "image_scaling_effect": "smooth",
         "locked_border_color": "#FAAD14FF",
         "locked_shadow_color": "#FAAD14FF",
         "middle_mouse_button_action": "reset_zoom",
@@ -984,6 +1103,26 @@
         "max_entries": 100,
         "retention_days": 7
     },
+    "radial_menu": {
+        "layout": [
+            "global_shortcuts/screenshot",
+            "global_shortcuts/screenshot_delay",
+            "global_shortcuts/screenshot_fixed",
+            "global_shortcuts/screenshot_ocr",
+            "global_shortcuts/screenshot_copy",
+            "global_shortcuts/pin_clipboard_content",
+            "global_shortcuts/restore_last_closed_windows",
+            "global_shortcuts/screen_record",
+            "tray.show-main-window",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    },
     "screen_recording": {
         "action_tools_layout": {
             "hidden": [
@@ -1029,6 +1168,7 @@
         "api_mode": "dxgi",
         "area_history": [
         ],
+        "audio_quality": "high",
         "auto_exit_after_recording_ends": false,
         "auto_hide_toolbar": false,
         "capture_toolbar_in_recording": true,
@@ -1046,6 +1186,7 @@
         "keyboard_background_color": "#000000CC",
         "keyboard_foreground_color": "#FFFFFFFF",
         "keyboard_size": 64,
+        "last_trim_export_format": "mp4",
         "loop_animated_images": true,
         "microphone_gain_db": 0,
         "mouse_click_color": "#00000000",
@@ -1060,6 +1201,7 @@
         "post_processing_enabled": false,
         "preserve_keyboard_shortcuts": true,
         "progress_bar_color": "#1677FFFF",
+        "progress_bar_size": 12,
         "record_control_keys": true,
         "record_letters_and_symbols": true,
         "record_mouse_clicks": false,
@@ -1150,6 +1292,7 @@
         },
         "middle_mouse_button_action": "pin",
         "pdf_page_size": "a4_portrait",
+        "play_shutter_sound_on_export": false,
         "quick_selection_modification": true,
         "restore_original_screen_colors": true,
         "save_as_file_dialog": "system",
@@ -1200,6 +1343,7 @@
     },
     "screenshot_selection": {
         "aspect_ratio": "free",
+        "background_blur_percent": 0,
         "background_opacity_percent": 0,
         "border_color": "#FFFFFFFF",
         "border_type": "shadow",
@@ -1216,6 +1360,8 @@
         "smart_selection": "window_sub_element"
     },
     "screenshot_shortcuts": {
+        "add_screenshot_region": [
+        ],
         "cancel_screenshot": [
             {
                 "portable": "Esc"
@@ -1235,6 +1381,8 @@
             {
                 "portable": "R"
             }
+        ],
+        "image_editing": [
         ],
         "keep_selection_width_and_height_consistent": [
             {
@@ -1366,6 +1514,8 @@
                 "portable": "Q"
             }
         ],
+        "subtract_screenshot_region": [
+        ],
         "switch_selection_between_window_and_window_sub_element": [
             {
                 "portable": "Tab"
@@ -1452,6 +1602,7 @@
                     "scrolling-screenshot"
                 ],
                 [
+                    "image-editing",
                     "upload-to-cloud",
                     "quick-save",
                     "save-as-file"
@@ -1559,6 +1710,7 @@
         "selection_border_color": "#4096FFFF",
         "selection_center_guide_line_color": "#4096FFFF",
         "selection_display_unit": "physical_pixels",
+        "selection_grid_guide_line_color": "#4096FF00",
         "selection_mask_color": "#00000080",
         "selection_toolbar_hidden": false,
         "selection_transition_animation": 32,
@@ -1568,12 +1720,13 @@
         "toolbar_size": "normal"
     },
     "storage": {
-        "schema_version": 12
+        "schema_version": 13
     },
     "system": {
         "application_priority": "above_normal",
         "application_qos": "user_interactive",
         "auto_start_at_boot": false,
+        "context_menu_merge": false,
         "context_menu_mode": "image_files",
         "context_menu_options": [
             "pin_to_screen_and_annotate"
