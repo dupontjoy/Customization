@@ -153,6 +153,8 @@
     "PreviewWidth": 300,
     "SideBarWidth": 225,
     "WindowHeight": 720,
+    "WindowLeft": 335,
+    "WindowTop": 60,
     "WindowWidth": 1000
   },
   "Commands": {
@@ -508,9 +510,7 @@
     "Gety.HandoffDismissCount": 0,
     "Gety.HandoffSilencedUntil": null,
     "Gety.HandoffRecentShownTimes": [
-      "2026-11-25T23:05:18.9880956+08:00",
-      "2026-11-26T12:33:38.2399146+08:00",
-      "2026-11-29T22:51:23.0851889+08:00"
+      "2026-12-07T13:35:58.4895079+08:00"
     ],
     "Gety.HandoffVariant": "b",
     "Gety.InlineNoticeShown": false,

@@ -1,4 +1,4 @@
-<config>
+<config version="2">
  <paths/>
  <sounddirs/>
  <dictionaryOrder id="0" name="">
@@ -88,8 +88,9 @@
  <preferences>
   <interfaceLanguage>zh_CN</interfaceLanguage>
   <interfaceFont>微软雅黑</interfaceFont>
-  <interfaceFontSize_0>12</interfaceFontSize_0>
-  <enableInterfaceFont>0</enableInterfaceFont>
+  <interfaceFontSize_0>9</interfaceFontSize_0>
+  <enableInterfaceFontFamily>0</enableInterfaceFontFamily>
+  <enableInterfaceFontSize>0</enableInterfaceFontSize>
   <customFonts monospace="Courier New" sans-serif="Arial" serif="Arial" standard="Arial"/>
   <useFallbackFonts>1</useFallbackFonts>
   <displayStyle></displayStyle>
@@ -123,6 +124,7 @@
   <ignoreOwnClipboardChanges>0</ignoreOwnClipboardChanges>
   <scanToMainWindow>1</scanToMainWindow>
   <ignoreDiacritics>0</ignoreDiacritics>
+  <searchMode>prefix</searchMode>
   <ignorePunctuation>1</ignorePunctuation>
   <sessionCollapse>1</sessionCollapse>
   <pronounceOnLoadMain>1</pronounceOnLoadMain>
@@ -185,12 +187,16 @@
  <popupWindowGeometry2>AdnQywADAAAAAAABAAAAIAAAAPcAAAGvAAAAAQAAACAAAAD3AAABrwAAAAAAAAAABVYAAAABAAAAIAAAAPcAAAGv</popupWindowGeometry2>
  <pinPopupWindow>0</pinPopupWindow>
  <popupWindowAlwaysOnTop>0</popupWindowAlwaysOnTop>
- <mainWindowState>AAAA/wAAAAD9AAAAAgAAAAAAAABNAAACivwCAAAAAfsAAAAUAHMAZQBhAHIAYwBoAFAAYQBuAGUAAAAANwAAAooAAAB/AP///wAAAAEAAADMAAAC1vwCAAAAA/sAAAASAGQAaQBjAHQAcwBQAGEAbgBlAQAAAEMAAAFdAAAAVgD////7AAAAGgBmAGEAdgBvAHIAaQB0AGUAcwBQAGEAbgBlAAAAARIAAADVAAAAVgD////7AAAAFgBoAGkAcwB0AG8AcgB5AFAAYQBuAGUBAAABpAAAAXUAAABWAP///wAABTAAAALWAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAIAAAAUAG4AYQB2AFQAbwBvAGwAYgBhAHIBAAAAAP////8AAAAAAAAAAAAAABoAZABpAGMAdABpAG8AbgBhAHIAeQBCAGEAcgEAAAH+/////wAAAAAAAAAA</mainWindowState>
+ <mainWindowState>AAAA/wAAAAD9AAAAAgAAAAAAAABNAAACivwCAAAAAfsAAAAUAHMAZQBhAHIAYwBoAFAAYQBuAGUAAAAANwAAAooAAAB/AP///wAAAAEAAADMAAAC1PwCAAAAA/sAAAASAGQAaQBjAHQAcwBQAGEAbgBlAQAAAEUAAAFcAAAAVgD////7AAAAGgBmAGEAdgBvAHIAaQB0AGUAcwBQAGEAbgBlAAAAARIAAADVAAAAVgD////7AAAAFgBoAGkAcwB0AG8AcgB5AFAAYQBuAGUBAAABpQAAAXQAAABWAP///wAABTAAAALUAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAIAAAAUAG4AYQB2AFQAbwBvAGwAYgBhAHIBAAAAAP////8AAAAAAAAAAAAAABoAZABpAGMAdABpAG8AbgBhAHIAeQBCAGEAcgEAAAI2/////wAAAAAAAAAA</mainWindowState>
  <mainWindowGeometry>AdnQywADAAAAAAAA////+QAABf8AAAMvAAAAxgAAAF8AAANSAAACeAAAAAACAAAABgAAAAAAAAAAFwAABf8AAAMv</mainWindowGeometry>
+ <dockWidgetSizes>
+  <dockWidget height="348" name="dictsPane" width="204"/>
+  <dockWidget height="372" name="historyPane" width="204"/>
+ </dockWidgetSizes>
  <dictInfoGeometry></dictInfoGeometry>
  <inspectorGeometry></inspectorGeometry>
  <dictionariesDialogGeometry>AdnQywADAAAAAAD+AAAARQAABEQAAAJ3AAAA/gAAAGQAAAREAAACdwAAAAAAAAAABVYAAAD+AAAAZAAABEQAAAJ3</dictionariesDialogGeometry>
- <timeForNewReleaseCheck>2026-12-03T13:36:16</timeForNewReleaseCheck>
+ <timeForNewReleaseCheck>2026-12-07T17:49:24</timeForNewReleaseCheck>
  <skippedRelease>26.11.1</skippedRelease>
  <showingDictBarNames>0</showingDictBarNames>
  <usingToolbarsIconSize>1</usingToolbarsIconSize>

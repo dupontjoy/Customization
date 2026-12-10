@@ -1,0 +1,797 @@
+{
+  "app": {
+    "firstSeenUnix": 1796624572,
+    "lastSeenVersion": "1.6.42",
+    "onboardingCompleted": true
+  },
+  "capture": {
+    "beautyShellDefaultsVersion": 2,
+    "beautyShellTheme": "sunrise_coral",
+    "markup": {
+      "arrowOutlineColor": "#ffffff",
+      "arrowOutlineWidth": 0,
+      "arrowShadow": false,
+      "arrowStyle": 2,
+      "color": "#f43f5e",
+      "cornerRadius": 0.0,
+      "endCap": 4,
+      "families": {
+        "highlight": {
+          "color": "#facc15",
+          "strokeWidth": 3
+        },
+        "magnifier": {
+          "color": "#ffffff",
+          "strokeWidth": 3
+        },
+        "privacyBrush": {
+          "strokeWidth": 16
+        },
+        "shapeLine": {
+          "color": "#f43f5e",
+          "strokeWidth": 4
+        },
+        "text": {
+          "color": "#f43f5e",
+          "fontSize": 18
+        }
+      },
+      "fillMode": false,
+      "lineArrowEnabled": false,
+      "lineStyle": 0,
+      "magnifier": {
+        "calloutMode": true,
+        "calloutStyle": 2,
+        "color": "#ffffff",
+        "radius": 64,
+        "scale": 2.0,
+        "shape": 0,
+        "showBadge": true
+      },
+      "mosaicType": 0,
+      "numberFormat": 0,
+      "numberShape": 0,
+      "outlineWidth": 2,
+      "shapeBorderColor": "auto",
+      "shapeBorderEnabled": true,
+      "shapeBorderWidth": 4,
+      "shapeFillColor": "#fef3c7",
+      "smoothCurve": false,
+      "spotlightBorder": false,
+      "spotlightDim": 55,
+      "spotlightEllipse": false,
+      "startCap": 0,
+      "strokeWidth": 4,
+      "text": {
+        "align": 0,
+        "bold": true,
+        "boxBorder": false,
+        "boxBorderColor": "#f43f5e",
+        "boxBorderStyle": 0,
+        "boxBorderWidth": 2.0,
+        "boxCornerRadius": 6.0,
+        "boxFill": false,
+        "boxFillColor": "#ffffff",
+        "curvedMode": false,
+        "curvedPathStyle": 3,
+        "curvedShowEndDots": true,
+        "curvedShowPath": true,
+        "fontFamily": "",
+        "italic": false,
+        "outline": false,
+        "outlineColor": "auto",
+        "shadow": false,
+        "underline": false
+      },
+      "textMarkupMode": 0
+    }
+  },
+  "clipboard": {
+    "enabled": true
+  },
+  "dialog": {
+    "appMemories": {
+      "7zfm.exe": {
+        "fixedWorkspace": "",
+        "isFixed": false,
+        "path": "N_m3u8DL-RE",
+        "processName": "7zFM.exe",
+        "timestamp": 1796635136
+      },
+      "firefox.exe": {
+        "fixedWorkspace": "",
+        "isFixed": false,
+        "path": "E:\\Cing@Soft",
+        "processName": "firefox.exe",
+        "timestamp": 1796783682
+      }
+    },
+    "autoSwitch": true,
+    "blacklist": [],
+    "directTypeInDialog": true,
+    "directTypeInExplorer": false,
+    "enableInlineSearch": true,
+    "enabled": true,
+    "favorites": [
+      "C:\\Users\\Cing\\Desktop",
+      "C:\\Users\\Cing\\Downloads",
+      "E:\\My Documents"
+    ],
+    "inlineSearchHotkey": "Ctrl+Shift+G",
+    "perAppMemory": true,
+    "quickJumpHotkey": "Ctrl+G",
+    "quickSwitch": true,
+    "recentPaths": [
+      "E:\\Cing@Soft",
+      "N_m3u8DL-RE"
+    ],
+    "ribbonEnabled": true,
+    "ribbonPosition": "top-right"
+  },
+  "general": {
+    "accentColor": "blue",
+    "keycastEnabled": true,
+    "shellMenuLocksmithEnabled": false,
+    "showOnboarding": false,
+    "theme": "dark"
+  },
+  "gesture": {
+    "autoBypassFullscreen": true,
+    "autoBypassProRightClickApps": true,
+    "edgeAppVolumePresetV1Migrated": true,
+    "edgeBrightnessPresetV1Migrated": true,
+    "enableScribbleCancel": true,
+    "enabled": true,
+    "initialTimeoutMs": 0,
+    "initialTimeoutV2Migrated": true,
+    "loopVirtualDesktop": true,
+    "minSegmentDistance": 24,
+    "pauseCancelEnabled": true,
+    "pauseCancelMs": 700,
+    "paused": false,
+    "profiles": [
+      {
+        "mappings": [
+          {
+            "action": {
+              "description": "恢复最近关闭的标签页 (浏览器专用)",
+              "keyStroke": "Ctrl+Shift+T",
+              "name": "恢复关闭的标签页",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "R-D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "粘贴 (浏览器 Profile 中下右映射为粘贴)",
+              "keyStroke": "Ctrl+V",
+              "name": "粘贴",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "D-R",
+            "instantExecute": false,
+            "silentToast": false
+          }
+        ],
+        "name": "browser",
+        "triggerStates": {}
+      },
+      {
+        "mappings": [
+          {
+            "action": {
+              "description": "网页/浏览器/文件管理器后退",
+              "keyStroke": "Alt+Left",
+              "name": "后退",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "L",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "网页/浏览器/文件管理器前进",
+              "keyStroke": "Alt+Right",
+              "name": "前进",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 25,
+              "description": "按住右键向上滚动滚轮切换至上一个虚拟桌面",
+              "name": "上一个虚拟桌面",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "WheelUp",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 26,
+              "description": "按住右键向下滚动滚轮切换至下一个虚拟桌面",
+              "name": "下一个虚拟桌面",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "WheelDown",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "全局多媒体上一曲 (鼠标中键向左滑动)",
+              "keyStroke": "MediaPrev",
+              "name": "上一曲",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "Middle+L",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "全局多媒体下一曲 (鼠标中键向右滑动)",
+              "keyStroke": "MediaNext",
+              "name": "下一曲",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "Middle+R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 2,
+              "description": "最大化或还原当前窗口",
+              "name": "最大化/还原",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "U",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 3,
+              "description": "最小化当前窗口",
+              "name": "最小化",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "关闭当前标签页或文档",
+              "keyStroke": "Ctrl+W",
+              "name": "关闭标签页",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "D-R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "重新打开最近关闭的标签页 (如 Chrome/Edge 恢复标签)",
+              "keyStroke": "Ctrl+Shift+T",
+              "name": "恢复关闭的标签页",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "R-D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "关闭当前活动窗口或应用程序",
+              "keyStroke": "Alt+F4",
+              "name": "关闭窗口",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "D-L",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "切换到下一个标签页",
+              "keyStroke": "Ctrl+Tab",
+              "name": "下一个标签页",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "U-R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "切换到上一个标签页",
+              "keyStroke": "Ctrl+Shift+Tab",
+              "name": "上一个标签页",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "U-L",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "刷新页面",
+              "keyStroke": "F5",
+              "name": "刷新",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "L-U-R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "新建标签页",
+              "keyStroke": "Ctrl+T",
+              "name": "新建标签页",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "U-D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "一键显示/隐藏桌面",
+              "keyStroke": "Win+D",
+              "name": "显示桌面",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "L-D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "打开 Windows 任务视图",
+              "keyStroke": "Win+Tab",
+              "name": "任务视图",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "R-U",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 10,
+              "description": "唤起 Tools3000 屏幕截图",
+              "name": "屏幕截图",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "D-R-D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 31,
+              "description": "画 T 形（←→↓）翻译当前选中或剪贴板中的文字",
+              "name": "划词翻译",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "L-R-D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "剪切选中内容",
+              "keyStroke": "Ctrl+X",
+              "name": "剪切",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "L-U",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "全选当前内容",
+              "keyStroke": "Ctrl+A",
+              "name": "全选",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "R-L",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "撤销上一步操作",
+              "keyStroke": "Ctrl+Z",
+              "name": "撤销",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "L-R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "强制刷新忽略缓存",
+              "keyStroke": "Ctrl+F5",
+              "name": "强制刷新",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "U-D-U",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "打开 Windows 任务管理器",
+              "keyStroke": "Ctrl+Shift+Escape",
+              "name": "任务管理器",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "D-U-D",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 29,
+              "description": "提高光标所在显示器的硬件亮度",
+              "name": "调高屏幕亮度",
+              "type": 2
+            },
+            "enabled": false,
+            "gestureCode": "LeftEdge+WheelUp",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 30,
+              "description": "降低光标所在显示器的硬件亮度",
+              "name": "调低屏幕亮度",
+              "type": 2
+            },
+            "enabled": false,
+            "gestureCode": "LeftEdge+WheelDown",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 44,
+              "description": "在屏幕右边缘向上滚动滚轮，独立调高当前应用音量",
+              "name": "调高当前应用音量",
+              "type": 2
+            },
+            "enabled": false,
+            "gestureCode": "RightEdge+WheelUp",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 45,
+              "description": "在屏幕右边缘向下滚动滚轮，独立调低当前应用音量",
+              "name": "调低当前应用音量",
+              "type": 2
+            },
+            "enabled": false,
+            "gestureCode": "RightEdge+WheelDown",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 46,
+              "description": "在屏幕右边缘向左滑动，一键静音或恢复当前应用音量",
+              "name": "静音当前应用",
+              "type": 2
+            },
+            "enabled": false,
+            "gestureCode": "RightEdge+L",
+            "instantExecute": false,
+            "silentToast": false
+          }
+        ],
+        "name": "default",
+        "triggerStates": {}
+      },
+      {
+        "mappings": [
+          {
+            "action": {
+              "description": "刷新桌面图标与排列",
+              "keyStroke": "F5",
+              "name": "刷新桌面",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "U",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 10,
+              "description": "唤起 Tools3000 屏幕截图",
+              "name": "屏幕截图",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "D-R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "description": "快速打开 Windows 资源管理器",
+              "keyStroke": "Win+E",
+              "name": "打开此电脑",
+              "type": 0
+            },
+            "enabled": true,
+            "gestureCode": "L",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 16,
+              "description": "呼出 Tools3000 文件与内容搜索",
+              "name": "全局秒搜",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 5,
+              "description": "一键最小化所有窗口显示桌面",
+              "name": "显示桌面",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "D",
+            "instantExecute": false,
+            "silentToast": false
+          }
+        ],
+        "name": "special_desktop",
+        "triggerStates": {}
+      },
+      {
+        "mappings": [
+          {
+            "action": {
+              "builtinCmd": 25,
+              "description": "向左滑动切换至上一个虚拟桌面",
+              "name": "上一个虚拟桌面",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "L",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 26,
+              "description": "向右滑动切换至下一个虚拟桌面",
+              "name": "下一个虚拟桌面",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "R",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 7,
+              "description": "呼出 Windows 任务视图 / 时间线",
+              "name": "任务视图",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "U",
+            "instantExecute": false,
+            "silentToast": false
+          },
+          {
+            "action": {
+              "builtinCmd": 5,
+              "description": "快速显示桌面或还原",
+              "name": "显示桌面",
+              "type": 2
+            },
+            "enabled": true,
+            "gestureCode": "D",
+            "instantExecute": false,
+            "silentToast": false
+          }
+        ],
+        "name": "special_taskbar",
+        "triggerStates": {
+          "right": "disabled"
+        }
+      }
+    ],
+    "quickTranslateDefaultV1Migrated": true,
+    "scopeRules": [],
+    "shapeMatchThreshold": 75,
+    "showActionHint": true,
+    "targetMode": "underPointer",
+    "taskbarRightClickPassthroughV1Migrated": true,
+    "trailFadeEnabled": true,
+    "trailVisible": true,
+    "triggerButton": "right"
+  },
+  "hotkeys": {
+    "appExclusionInitialized": true,
+    "perHotkeyExcludedApps": {
+      "Translate Selection": [
+        "ssms.exe",
+        "emacs.exe",
+        "runemacs.exe"
+      ]
+    }
+  },
+  "keyboardRemapper": {
+    "enabled": false
+  },
+  "keycast": {
+    "enabled": true
+  },
+  "picasa_viewer": {
+    "enabled": false
+  },
+  "plugins": {
+    "capture": {
+      "enabled": true
+    },
+    "clipboard": {
+      "enabled": true
+    },
+    "dialog_enhancer": {
+      "enabled": true
+    },
+    "dialogenhancer": {
+      "enabled": true
+    },
+    "file_locksmith": {
+      "enabled": false
+    },
+    "gesture": {
+      "enabled": true
+    },
+    "keyboard_remapper": {
+      "enabled": false
+    },
+    "keycast": {
+      "enabled": true
+    },
+    "picasa_viewer": {
+      "enabled": false
+    },
+    "quick_look": {
+      "enabled": false
+    },
+    "remote": {
+      "enabled": false
+    },
+    "remote_boost": {
+      "enabled": false
+    },
+    "search": {
+      "enabled": true
+    },
+    "spotlight": {
+      "enabled": true
+    },
+    "text_expander": {
+      "enabled": true
+    },
+    "window_manager": {
+      "enabled": false
+    }
+  },
+  "quicklook": {
+    "enabled": false
+  },
+  "recording": {
+    "studioCornerRadius": 18.0,
+    "studioInsetBorder": 7.0,
+    "studioPaddingRatio": 0.092,
+    "studioShadow": 0.72,
+    "studioStageSchemaVersion": 3,
+    "studioTheme": "mesh_champagne_gold",
+    "videoFormat": "mp4_h264"
+  },
+  "remote_boost": {
+    "enabled": false
+  },
+  "search": {
+    "defaultSearchMode": "both",
+    "enabled": true,
+    "lastKnownTotalRecords": 503812,
+    "pipeToken": "3155f1d94abfba81f57bc53bddcd136f",
+    "uiPreferences": {
+      "searchMode": "both"
+    },
+    "windowHeight": 600,
+    "windowWidth": 800,
+    "windowX": 460,
+    "windowY": 135
+  },
+  "spotlight": {
+    "enabled": true,
+    "holdDurationV2Migrated": true
+  },
+  "textExpander": {
+    "enabled": true
+  },
+  "ui": {
+    "settingsWindow": {
+      "dpi": 120,
+      "height": 938,
+      "width": 1375,
+      "x": 272,
+      "y": 41
+    }
+  },
+  "update": {
+    "lastAttemptUnix": 1796883928,
+    "lastEnvPingMonth": "2026-12",
+    "lastModPingCatalogRev": 2,
+    "lastModPingMonth": "2026-12",
+    "lastPingDay": "2026-12-10",
+    "lastPingDayVersion": "1.6.42",
+    "lastPingMonth": "2026-12",
+    "lastPingWeek": "2026-W50",
+    "lastSuccessUnix": 1796883930
+  },
+  "windowManager": {
+    "enabled": false
+  }
+}

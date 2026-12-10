@@ -215,6 +215,9 @@ xcopy "%BackupDir%\..\..\Software\totalcmd64\user\TCIgnore.ini" "%SyncDir%\Custo
 xcopy "%BackupDir%\..\..\Software\totalcmd64\Tools\Everything.ini" "%SyncDir%\Customization\Software\TotalCMD\Tools\" /y
 xcopy "%BackupDir%\..\..\Software\totalcmd64\Tools\updateNotepad4.cmd" "%SyncDir%\Customization\Software\TotalCMD\Tools\" /y
 
+:tools3000
+xcopy "%BackupDir%\..\..\Software\Tools3000\data\config\config.json" "%SyncDir%\Customization\Software\Tools3000\" /y
+
 :trafficmonitor
 xcopy "%BackupDir%\..\..\Software\TrafficMonitor\config.ini" "%SyncDir%\Customization\Software\TrafficMonitor\" /y
 xcopy "%BackupDir%\..\..\Software\TrafficMonitor\global_cfg.ini" "%SyncDir%\Customization\Software\TrafficMonitor\" /y
