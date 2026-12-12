@@ -1102,9 +1102,9 @@ env2=value2</edtAppEnv>
 		<SchType>10</SchType>
 		<StartDateTime>2024-12-26 07:00:00</StartDateTime>
 		<EndDateTime>2026-12-06 23:40:48</EndDateTime>
-		<NextRunDateTime>2036-12-07 13:55:08</NextRunDateTime>
+		<NextRunDateTime>2126-11-18 09:27:34</NextRunDateTime>
 		<NextRunTime>下次启动后</NextRunTime>
-		<LastRunTime>2026-12-10 07:52:50</LastRunTime>
+		<LastRunTime>2026-12-12 09:27:34</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -1470,10 +1470,10 @@ env2=value2</edtAppEnv>
 		<HasEndDateTime>0</HasEndDateTime>
 		<SchType>3</SchType>
 		<StartDateTime>2024-12-26 10:00:00</StartDateTime>
-		<EndDateTime>2026-11-07 10:42:08</EndDateTime>
-		<NextRunDateTime>2026-12-12 10:00:00</NextRunDateTime>
-		<NextRunTime>2026-12-12 10:00:00</NextRunTime>
-		<LastRunTime>2026-12-05 10:00:00</LastRunTime>
+		<EndDateTime>2026-12-12 21:24:16</EndDateTime>
+		<NextRunDateTime>2026-12-19 10:00:00</NextRunDateTime>
+		<NextRunTime>2026-12-19 10:00:00</NextRunTime>
+		<LastRunTime>2026-12-12 10:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -2425,7 +2425,7 @@ env2=value2</edtAppEnv>
 				</Param>
 				<Name>更新SnowShot</Name>
 				<ID>205</ID>
-				<Stat>1</Stat>
+				<Stat>0</Stat>
 			</Tasker>
 		</Actions>
 	</TaskItem>
@@ -2655,9 +2655,9 @@ env2=value2</edtAppEnv>
 		<SchType>2</SchType>
 		<StartDateTime>2026-06-07 21:00:00</StartDateTime>
 		<EndDateTime>2026-11-26 14:32:32</EndDateTime>
-		<NextRunDateTime>2026-12-10 21:00:00</NextRunDateTime>
-		<NextRunTime>2026-12-10 21:00:00</NextRunTime>
-		<LastRunTime>2026-12-09 21:00:02</LastRunTime>
+		<NextRunDateTime>2026-12-12 21:00:00</NextRunDateTime>
+		<NextRunTime>2026-12-12 21:00:00</NextRunTime>
+		<LastRunTime>2026-12-11 21:00:01</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>
@@ -3377,9 +3377,9 @@ env2=value2</edtAppEnv>
 		<SchType>2</SchType>
 		<StartDateTime>2026-01-19 22:00:00</StartDateTime>
 		<EndDateTime>2026-08-19 13:45:36</EndDateTime>
-		<NextRunDateTime>2026-12-10 22:00:00</NextRunDateTime>
-		<NextRunTime>2026-12-10 22:00:00</NextRunTime>
-		<LastRunTime>2026-12-09 22:00:00</LastRunTime>
+		<NextRunDateTime>2026-12-12 22:00:00</NextRunDateTime>
+		<NextRunTime>2026-12-12 22:00:00</NextRunTime>
+		<LastRunTime>2026-12-11 22:00:00</LastRunTime>
 		<Fav>0</Fav>
 		<Ver>7</Ver>
 		<Param>

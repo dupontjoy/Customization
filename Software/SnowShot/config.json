@@ -1179,7 +1179,9 @@
         "enable_webcam": false,
         "encoder": "h264_hw",
         "encoding_preset": "veryfast",
+        "export_encoding_preset": "disabled",
         "follow_mouse": false,
+        "follow_mouse_optimize_full_screen": true,
         "follow_mouse_reduce_jitter": true,
         "follow_mouse_smooth_movement": true,
         "frame_rate": 30,
@@ -1190,6 +1192,7 @@
         "loop_animated_images": true,
         "microphone_gain_db": 0,
         "mouse_click_color": "#00000000",
+        "mouse_effects_frame_rate": 60,
         "mouse_highlight_color": "#FFFF0080",
         "mouse_highlight_enabled": false,
         "mouse_highlight_radius": 41,
@@ -1718,6 +1721,13 @@
         "show_edit_selection_toolbar": true,
         "show_guides_by_default": false,
         "toolbar_size": "normal"
+    },
+    "silent_execution": {
+        "applies_to": [
+        ],
+        "excluded_actions": [
+        ],
+        "minimal_mode": true
     },
     "storage": {
         "schema_version": 13

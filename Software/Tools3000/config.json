@@ -1,7 +1,7 @@
 {
   "app": {
     "firstSeenUnix": 1796624572,
-    "lastSeenVersion": "1.6.42",
+    "lastSeenVersion": "1.6.44",
     "onboardingCompleted": true
   },
   "capture": {
@@ -101,9 +101,16 @@
       "firefox.exe": {
         "fixedWorkspace": "",
         "isFixed": false,
-        "path": "E:\\Cing@Soft",
+        "path": "E:\\Cing@Pic",
         "processName": "firefox.exe",
-        "timestamp": 1796783682
+        "timestamp": 1796900420
+      },
+      "notepad4.exe": {
+        "fixedWorkspace": "",
+        "isFixed": false,
+        "path": "E:\\My Documents\\Nutstore\\NutStoreSync\\笔记\\听书",
+        "processName": "Notepad4.exe",
+        "timestamp": 1796999930
       }
     },
     "autoSwitch": true,
@@ -117,11 +124,14 @@
       "C:\\Users\\Cing\\Downloads",
       "E:\\My Documents"
     ],
+    "includeSystemRecent": true,
     "inlineSearchHotkey": "Ctrl+Shift+G",
     "perAppMemory": true,
     "quickJumpHotkey": "Ctrl+G",
     "quickSwitch": true,
     "recentPaths": [
+      "E:\\My Documents\\Nutstore\\NutStoreSync\\笔记\\听书",
+      "E:\\Cing@Pic",
       "E:\\Cing@Soft",
       "N_m3u8DL-RE"
     ],
@@ -752,12 +762,12 @@
     "enabled": false
   },
   "search": {
-    "defaultSearchMode": "both",
+    "defaultSearchMode": "name",
     "enabled": true,
-    "lastKnownTotalRecords": 503812,
+    "lastKnownTotalRecords": 529476,
     "pipeToken": "3155f1d94abfba81f57bc53bddcd136f",
     "uiPreferences": {
-      "searchMode": "both"
+      "searchMode": "name"
     },
     "windowHeight": 600,
     "windowWidth": 800,
@@ -781,15 +791,15 @@
     }
   },
   "update": {
-    "lastAttemptUnix": 1796883928,
+    "lastAttemptUnix": 1797038855,
     "lastEnvPingMonth": "2026-12",
     "lastModPingCatalogRev": 2,
     "lastModPingMonth": "2026-12",
-    "lastPingDay": "2026-12-10",
-    "lastPingDayVersion": "1.6.42",
+    "lastPingDay": "2026-12-12",
+    "lastPingDayVersion": "1.6.44",
     "lastPingMonth": "2026-12",
     "lastPingWeek": "2026-W50",
-    "lastSuccessUnix": 1796883930
+    "lastSuccessUnix": 1797038857
   },
   "windowManager": {
     "enabled": false
