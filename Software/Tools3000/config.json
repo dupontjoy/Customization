@@ -1,7 +1,7 @@
 {
   "app": {
     "firstSeenUnix": 1796624572,
-    "lastSeenVersion": "1.6.44",
+    "lastSeenVersion": "1.6.45",
     "onboardingCompleted": true
   },
   "capture": {
@@ -101,9 +101,9 @@
       "firefox.exe": {
         "fixedWorkspace": "",
         "isFixed": false,
-        "path": "E:\\Cing@Pic",
+        "path": "E:\\Cing@Soft",
         "processName": "firefox.exe",
-        "timestamp": 1796900420
+        "timestamp": 1797250299
       },
       "notepad4.exe": {
         "fixedWorkspace": "",
@@ -130,9 +130,12 @@
     "quickJumpHotkey": "Ctrl+G",
     "quickSwitch": true,
     "recentPaths": [
+      "E:\\Cing@Soft",
+      "E:\\Cing@Soft\\Microsoft\\NewPC-Tools\\激活工具",
+      "E:\\Download",
+      "E:\\Cing@Soft\\Listary",
       "E:\\My Documents\\Nutstore\\NutStoreSync\\笔记\\听书",
       "E:\\Cing@Pic",
-      "E:\\Cing@Soft",
       "N_m3u8DL-RE"
     ],
     "ribbonEnabled": true,
@@ -791,15 +794,15 @@
     }
   },
   "update": {
-    "lastAttemptUnix": 1797038855,
+    "lastAttemptUnix": 1797253575,
     "lastEnvPingMonth": "2026-12",
     "lastModPingCatalogRev": 2,
     "lastModPingMonth": "2026-12",
-    "lastPingDay": "2026-12-12",
-    "lastPingDayVersion": "1.6.44",
+    "lastPingDay": "2026-12-14",
+    "lastPingDayVersion": "1.6.45",
     "lastPingMonth": "2026-12",
-    "lastPingWeek": "2026-W50",
-    "lastSuccessUnix": 1797038857
+    "lastPingWeek": "2026-W51",
+    "lastSuccessUnix": 1797253577
   },
   "windowManager": {
     "enabled": false
