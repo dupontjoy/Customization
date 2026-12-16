@@ -101,9 +101,9 @@
       "firefox.exe": {
         "fixedWorkspace": "",
         "isFixed": false,
-        "path": "E:\\Cing@Soft",
+        "path": "E:\\Cing@Soft\\FQ",
         "processName": "firefox.exe",
-        "timestamp": 1797250299
+        "timestamp": 1797329350
       },
       "notepad4.exe": {
         "fixedWorkspace": "",
@@ -130,6 +130,7 @@
     "quickJumpHotkey": "Ctrl+G",
     "quickSwitch": true,
     "recentPaths": [
+      "E:\\Cing@Soft\\FQ",
       "E:\\Cing@Soft",
       "E:\\Cing@Soft\\Microsoft\\NewPC-Tools\\激活工具",
       "E:\\Download",
@@ -154,9 +155,10 @@
     "edgeAppVolumePresetV1Migrated": true,
     "edgeBrightnessPresetV1Migrated": true,
     "enableScribbleCancel": true,
-    "enabled": true,
+    "enabled": false,
     "initialTimeoutMs": 0,
     "initialTimeoutV2Migrated": true,
+    "injectedMousePolicy": "auto",
     "loopVirtualDesktop": true,
     "minSegmentDistance": 24,
     "pauseCancelEnabled": true,
@@ -671,14 +673,20 @@
       }
     ],
     "quickTranslateDefaultV1Migrated": true,
+    "replaceSimilarTracks": true,
     "scopeRules": [],
     "shapeMatchThreshold": 75,
     "showActionHint": true,
     "targetMode": "underPointer",
     "taskbarRightClickPassthroughV1Migrated": true,
+    "trailColor": "#3B82F6",
+    "trailColorMode": "auto",
     "trailFadeEnabled": true,
+    "trailOutlineWidth": 1.5,
     "trailVisible": true,
-    "triggerButton": "right"
+    "trailWidth": 2.5,
+    "triggerButton": "right",
+    "webSearchEngine": "bing"
   },
   "hotkeys": {
     "appExclusionInitialized": true,
@@ -691,7 +699,124 @@
     }
   },
   "keyboardRemapper": {
-    "enabled": false
+    "appProfiles": [
+      {
+        "capsRules": [
+          {
+            "enabled": true,
+            "id": "vscode-r",
+            "label": "Rename Symbol",
+            "targetType": "key",
+            "targetValue": "F2",
+            "trigger": "R"
+          },
+          {
+            "enabled": true,
+            "id": "vscode-d",
+            "label": "Select Next Occurrence",
+            "targetType": "combo",
+            "targetValue": "Ctrl+D",
+            "trigger": "D"
+          },
+          {
+            "enabled": true,
+            "id": "vscode-f",
+            "label": "Search Workspace",
+            "targetType": "combo",
+            "targetValue": "Ctrl+Shift+F",
+            "trigger": "F"
+          }
+        ],
+        "enabled": true,
+        "id": "vscode",
+        "keyRules": [],
+        "name": "VS Code",
+        "processName": "code.exe",
+        "shortcutRules": []
+      }
+    ],
+    "capsLayer": {
+      "enabled": true,
+      "rules": [
+        {
+          "enabled": true,
+          "id": "esdf-e",
+          "label": "Up",
+          "targetType": "key",
+          "targetValue": "Up",
+          "trigger": "E"
+        },
+        {
+          "enabled": true,
+          "id": "esdf-d",
+          "label": "Down",
+          "targetType": "key",
+          "targetValue": "Down",
+          "trigger": "D"
+        },
+        {
+          "enabled": true,
+          "id": "esdf-s",
+          "label": "Left",
+          "targetType": "key",
+          "targetValue": "Left",
+          "trigger": "S"
+        },
+        {
+          "enabled": true,
+          "id": "esdf-f",
+          "label": "Right",
+          "targetType": "key",
+          "targetValue": "Right",
+          "trigger": "F"
+        },
+        {
+          "enabled": true,
+          "id": "esdf-w",
+          "label": "Home",
+          "targetType": "key",
+          "targetValue": "Home",
+          "trigger": "W"
+        },
+        {
+          "enabled": true,
+          "id": "esdf-r",
+          "label": "End",
+          "targetType": "key",
+          "targetValue": "End",
+          "trigger": "R"
+        },
+        {
+          "enabled": true,
+          "id": "esdf-a",
+          "label": "Backspace",
+          "targetType": "key",
+          "targetValue": "Backspace",
+          "trigger": "A"
+        },
+        {
+          "enabled": true,
+          "id": "esdf-g",
+          "label": "Delete",
+          "targetType": "key",
+          "targetValue": "Delete",
+          "trigger": "G"
+        }
+      ],
+      "shiftCapsTogglesNative": true,
+      "tapAction": "toggle_caps"
+    },
+    "enabled": true,
+    "excludedApps": [
+      "cs2.exe",
+      "dota2.exe",
+      "valorant.exe",
+      "mstsc.exe",
+      "vmware.exe"
+    ],
+    "keyRules": [],
+    "passthroughShortcuts": [],
+    "shortcutRules": []
   },
   "keycast": {
     "enabled": true
@@ -716,10 +841,10 @@
       "enabled": false
     },
     "gesture": {
-      "enabled": true
+      "enabled": false
     },
     "keyboard_remapper": {
-      "enabled": false
+      "enabled": true
     },
     "keycast": {
       "enabled": true
@@ -737,7 +862,7 @@
       "enabled": false
     },
     "search": {
-      "enabled": true
+      "enabled": false
     },
     "spotlight": {
       "enabled": true
@@ -766,8 +891,8 @@
   },
   "search": {
     "defaultSearchMode": "name",
-    "enabled": true,
-    "lastKnownTotalRecords": 529476,
+    "enabled": false,
+    "lastKnownTotalRecords": 317828,
     "pipeToken": "3155f1d94abfba81f57bc53bddcd136f",
     "uiPreferences": {
       "searchMode": "name"
@@ -794,15 +919,15 @@
     }
   },
   "update": {
-    "lastAttemptUnix": 1797253575,
+    "lastAttemptUnix": 1797380985,
     "lastEnvPingMonth": "2026-12",
     "lastModPingCatalogRev": 2,
     "lastModPingMonth": "2026-12",
-    "lastPingDay": "2026-12-14",
+    "lastPingDay": "2026-12-16",
     "lastPingDayVersion": "1.6.45",
     "lastPingMonth": "2026-12",
     "lastPingWeek": "2026-W51",
-    "lastSuccessUnix": 1797253577
+    "lastSuccessUnix": 1797380986
   },
   "windowManager": {
     "enabled": false
