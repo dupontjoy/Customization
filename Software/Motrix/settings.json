@@ -1,0 +1,361 @@
+{
+  "version": 14,
+  "engine": {
+    "rpcPort": 16800,
+    "rpcSecret": "",
+    "listenPort": 21301,
+    "dhtListenPort": 26701,
+    "dhtEnabled": true,
+    "performanceProfile": "auto",
+    "maxConcurrentDownloads": 10,
+    "maxConnectionPerServer": 64,
+    "split": 16,
+    "minSplitSize": 4194304,
+    "userAgent": "Motrix/2.0",
+    "connectTimeout": 30,
+    "socketTimeout": 30,
+    "maxTries": 5,
+    "retryWait": 10,
+    "lowestSpeedLimit": 0,
+    "dnsMode": "auto",
+    "btMaxPeers": 128,
+    "btEnableLpd": true,
+    "seedRatio": 1,
+    "seedTime": 60,
+    "fileAllocation": "none",
+    "remoteTime": false,
+    "diskCache": 33554432,
+    "sessionSaveInterval": 15,
+    "sqlite3Persistence": true,
+    "sqlite3DbPath": "",
+    "sqlite3HistoryLimit": -1,
+    "magnetResolveTimeout": 600
+  },
+  "app": {
+    "launchAtStartup": false,
+    "showMainWindowAtLogin": false,
+    "mainWindowMinWidth": 914,
+    "mainWindowMinHeight": 672,
+    "theme": "system",
+    "sidebarColor": "cyan",
+    "reduceMotion": true,
+    "hardwareAcceleration": true,
+    "language": "system",
+    "byteUnitSystem": "system",
+    "speedLimitUnits": {
+      "baseUpload": "kilo",
+      "baseDownload": "kilo",
+      "altUpload": "kilo",
+      "altDownload": "kilo"
+    },
+    "defaultSaveDir": "E:\\Download",
+    "downloadsOpeningView": "remember",
+    "fileDeletionMode": "trash",
+    "directoryPreferences": {
+      "favorites": [],
+      "recent": [
+        "E:\\Download"
+      ]
+    },
+    "notifyOnComplete": true,
+    "notifyOnError": true,
+    "notifyInAppOnComplete": true,
+    "notifyInAppOnError": true,
+    "notificationBadgeStyle": "count",
+    "autofillClipboardLinks": true,
+    "protocols": {
+      "magnet": true
+    },
+    "runMode": 1,
+    "lightweightMode": true,
+    "showDownloadProgress": false,
+    "keepStatsBarVisible": false,
+    "traySpeedometer": true,
+    "trayIconColor": "auto",
+    "magnetFileSelection": true,
+    "magnetFileSelectionAutoDownload": false,
+    "magnetFileSelectionTimeoutSeconds": 60,
+    "browserBridgeEnabled": true,
+    "liquidGlassEffect": false,
+    "warnBeforeQuit": true,
+    "checkForUpdatesOnLaunch": true,
+    "updateChannel": "stable"
+  },
+  "onboarding": {
+    "disclaimerAccepted": true
+  },
+  "nat": {
+    "enabled": true,
+    "preferredProtocol": "auto",
+    "mappingTtl": 7200,
+    "natTypeDetectionEnabled": false,
+    "stunServers": [],
+    "portReachabilityCheckEnabled": false,
+    "portCheckerEndpoints": [],
+    "autoDiagnostic": false,
+    "diagnosticIntervalSec": 3600
+  },
+  "proxy": {
+    "enabled": true,
+    "protocol": "http",
+    "host": "127.0.0.1",
+    "port": 7897,
+    "user": "",
+    "password": "",
+    "bypass": [],
+    "scopes": {
+      "download": true,
+      "updateApp": true,
+      "updateTrackers": true,
+      "plugins": true
+    }
+  },
+  "plugins": {},
+  "tracker": {
+    "autoSync": true,
+    "syncIntervalHours": 12,
+    "sourcesEnabled": true,
+    "sources": [
+      {
+        "id": "ngosang-best",
+        "label": "ngosang/trackerslist (best)",
+        "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt",
+        "builtin": true,
+        "enabled": true,
+        "cdn": false
+      },
+      {
+        "id": "ngosang-best-cdn",
+        "label": "ngosang/trackerslist (best, CDN)",
+        "url": "https://cdn.jsdelivr.net/gh/ngosang/trackerslist/trackers_best.txt",
+        "builtin": true,
+        "enabled": false,
+        "cdn": true
+      },
+      {
+        "id": "xiu2-best",
+        "label": "XIU2/TrackersListCollection (best)",
+        "url": "https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/best.txt",
+        "builtin": true,
+        "enabled": true,
+        "cdn": false
+      },
+      {
+        "id": "xiu2-best-cdn",
+        "label": "XIU2/TrackersListCollection (best, CDN)",
+        "url": "https://cdn.jsdelivr.net/gh/XIU2/TrackersListCollection/best.txt",
+        "builtin": true,
+        "enabled": false,
+        "cdn": true
+      },
+      {
+        "id": "anime-best",
+        "label": "DeSireFire/animeTrackerList (best)",
+        "url": "https://raw.githubusercontent.com/DeSireFire/animeTrackerList/master/AT_best.txt",
+        "builtin": true,
+        "enabled": false,
+        "cdn": false
+      },
+      {
+        "id": "anime-best-cdn",
+        "label": "DeSireFire/animeTrackerList (best, CDN)",
+        "url": "https://cdn.jsdelivr.net/gh/DeSireFire/animeTrackerList/AT_best.txt",
+        "builtin": true,
+        "enabled": false,
+        "cdn": true
+      }
+    ],
+    "probeEnabled": true,
+    "probeTimeoutMs": 5000,
+    "healthyThresholdMs": 3000,
+    "minSuccessRate": 0.5,
+    "maxTrackerCount": 50,
+    "blacklistEnabled": true,
+    "blacklistSources": [
+      {
+        "id": "xiu2-blacklist",
+        "label": "XIU2/TrackersListCollection (blacklist)",
+        "url": "https://cdn.jsdelivr.net/gh/XIU2/TrackersListCollection/blacklist.txt",
+        "builtin": true,
+        "enabled": true,
+        "cdn": true
+      },
+      {
+        "id": "anime-bad",
+        "label": "DeSireFire/animeTrackerList (bad)",
+        "url": "https://cdn.jsdelivr.net/gh/DeSireFire/animeTrackerList/AT_bad.txt",
+        "builtin": true,
+        "enabled": true,
+        "cdn": true
+      }
+    ]
+  },
+  "geoip": {
+    "enabled": false,
+    "source": "loyalsoldier",
+    "customUrl": "",
+    "maxmindLicenseKey": "",
+    "autoUpdate": true,
+    "autoUpdateIntervalDays": 7,
+    "lastUpdatedAt": 0,
+    "databaseVersion": ""
+  },
+  "media": {
+    "ffmpegBinaryPath": "D:\\Program Files\\CingFox\\Software\\MPV\\ffmpeg.exe",
+    "ffmpegStagingMB": 4096,
+    "ffmpegOpTimeoutSec": 1800,
+    "selectBeforeDownload": true,
+    "autoDownloadAfterSelectionTimeout": true,
+    "ytdlpEnabled": true,
+    "ytdlpBinaryPath": "D:\\Program Files\\CingFox\\Software\\MPV\\yt-dlp.exe",
+    "ytdlpFormat": "",
+    "ytdlpMaxHeight": 720
+  },
+  "dashboard": {
+    "version": 1,
+    "columns": 4,
+    "tiles": [
+      {
+        "id": "engine",
+        "enabled": true,
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      {
+        "id": "speedLimit",
+        "enabled": true,
+        "x": 1,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      {
+        "id": "speedUp",
+        "enabled": true,
+        "x": 2,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      {
+        "id": "speedDown",
+        "enabled": true,
+        "x": 3,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      {
+        "id": "active",
+        "enabled": true,
+        "x": 0,
+        "y": 1,
+        "w": 2,
+        "h": 1
+      },
+      {
+        "id": "transfer",
+        "enabled": true,
+        "x": 2,
+        "y": 1,
+        "w": 2,
+        "h": 1
+      },
+      {
+        "id": "activity",
+        "enabled": true,
+        "x": 0,
+        "y": 2,
+        "w": 4,
+        "h": 1
+      },
+      {
+        "id": "tasks",
+        "enabled": false,
+        "x": 2,
+        "y": 1,
+        "w": 2,
+        "h": 2
+      },
+      {
+        "id": "nat",
+        "enabled": false,
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    ]
+  },
+  "speedLimit": {
+    "base": {
+      "download": 0,
+      "upload": 0
+    },
+    "alt": {
+      "download": 524288,
+      "upload": 65536
+    },
+    "turtle": "off",
+    "auto": {
+      "schedule": {
+        "enabled": false,
+        "from": "23:00",
+        "to": "07:00",
+        "days": []
+      },
+      "videoApp": {
+        "enabled": false,
+        "processNames": []
+      },
+      "adaptive": {
+        "enabled": false,
+        "linkDown": 0,
+        "linkUp": 0,
+        "headroomPercent": 80,
+        "speedTest": {
+          "providers": [
+            {
+              "id": "cloudflare",
+              "label": "Cloudflare",
+              "download": {
+                "url": "https://speed.cloudflare.com/__down",
+                "sizeParam": "bytes"
+              },
+              "upload": {
+                "url": "https://speed.cloudflare.com/__up"
+              }
+            },
+            {
+              "id": "apple",
+              "label": "Apple",
+              "download": {
+                "url": "https://mensura.cdn-apple.com/api/v1/gm/large"
+              },
+              "upload": null
+            }
+          ],
+          "selectedProviderId": "cloudflare",
+          "concurrency": 4,
+          "maxDurationSec": 10,
+          "maxDataMB": 1024
+        }
+      }
+    }
+  },
+  "bridge": {
+    "fixedPort": "auto",
+    "instanceId": "af7b9fa0-c8e9-4eeb-9e53-5d933b6c9e3f"
+  },
+  "windowState": {
+    "main": {
+      "x": 311,
+      "y": 71,
+      "width": 918,
+      "height": 678,
+      "maximized": false
+    }
+  }
+}

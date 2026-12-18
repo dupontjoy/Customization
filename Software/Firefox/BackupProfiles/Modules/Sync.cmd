@@ -153,6 +153,9 @@ xcopy "%BackupDir%\..\..\..\MAA\RunMAA.cmd" "%SyncDir%\Customization\Software\MA
 xcopy "%BackupDir%\..\..\..\MAA\updateMaaResource.cmd" "%SyncDir%\Customization\Software\MAA\" /y
 xcopy "%BackupDir%\..\..\..\MAA\config\gui.json" "%SyncDir%\Customization\Software\MAA\" /y
 
+:Motrix
+xcopy "C:\Users\%USERNAME%\AppData\Roaming\Motrix\settings.json" "%SyncDir%\Customization\Software\Motrix\" /y
+
 :MPV
 robocopy "%BackupDir%\..\..\Software\MPV\installer" "%SyncDir%\Customization\Software\MPV\installer" /MIR /ZB /R:3 /W:5
 robocopy "%BackupDir%\..\..\Software\MPV\portable_config" "%SyncDir%\Customization\Software\MPV\portable_config" /MIR /ZB /R:3 /W:5

@@ -48,6 +48,9 @@ xcopy "%SyncDir%\Customization\Software\licalender\liConfig.json" "C:\Users\%USE
 :LXmusicDesktop
 robocopy "%SyncDir%\PSoftware\LXmusic\LxDatas" "C:\Users\%USERNAME%\AppData\Roaming\lx-music-desktop\LxDatas" /MIR /ZB /R:3 /W:5
 
+:Motrix
+xcopy "%SyncDir%\Customization\Software\Motrix\settings.json" "C:\Users\%USERNAME%\AppData\Roaming\Motrix\" /y
+
 :Rayburst
 xcopy "%SyncDir%\Customization\Software\Rayburst\config.json" "C:\Users\%USERNAME%\AppData\Roaming\dev.aninsomniacy.rayburst\" /y
 xcopy "%SyncDir%\Customization\Software\Rayburst\system.json" "C:\Users\%USERNAME%\AppData\Roaming\dev.aninsomniacy.rayburst\" /y

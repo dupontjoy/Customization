@@ -1,7 +1,7 @@
 {
   "app": {
     "firstSeenUnix": 1796624572,
-    "lastSeenVersion": "1.6.45",
+    "lastSeenVersion": "1.7.2",
     "onboardingCompleted": true
   },
   "capture": {
@@ -84,7 +84,8 @@
         "underline": false
       },
       "textMarkupMode": 0
-    }
+    },
+    "pinShowShadow": true
   },
   "clipboard": {
     "enabled": true
@@ -118,7 +119,7 @@
     "directTypeInDialog": true,
     "directTypeInExplorer": false,
     "enableInlineSearch": true,
-    "enabled": true,
+    "enabled": false,
     "favorites": [
       "C:\\Users\\Cing\\Desktop",
       "C:\\Users\\Cing\\Downloads",
@@ -144,10 +145,17 @@
   },
   "general": {
     "accentColor": "blue",
+    "fileManager": {
+      "customExePath": "",
+      "customOpenFolderArgs": "\"{dir}\"",
+      "customSelectFileArgs": "\"{path}\"",
+      "mode": "auto",
+      "presetId": "totalcmd"
+    },
     "keycastEnabled": true,
     "shellMenuLocksmithEnabled": false,
     "showOnboarding": false,
-    "theme": "dark"
+    "theme": "system"
   },
   "gesture": {
     "autoBypassFullscreen": true,
@@ -832,10 +840,10 @@
       "enabled": true
     },
     "dialog_enhancer": {
-      "enabled": true
+      "enabled": false
     },
     "dialogenhancer": {
-      "enabled": true
+      "enabled": false
     },
     "file_locksmith": {
       "enabled": false
@@ -919,15 +927,15 @@
     }
   },
   "update": {
-    "lastAttemptUnix": 1797380985,
+    "lastAttemptUnix": 1797570058,
     "lastEnvPingMonth": "2026-12",
-    "lastModPingCatalogRev": 2,
+    "lastModPingCatalogRev": 4,
     "lastModPingMonth": "2026-12",
-    "lastPingDay": "2026-12-16",
-    "lastPingDayVersion": "1.6.45",
+    "lastPingDay": "2026-12-18",
+    "lastPingDayVersion": "1.7.2",
     "lastPingMonth": "2026-12",
     "lastPingWeek": "2026-W51",
-    "lastSuccessUnix": 1797380986
+    "lastSuccessUnix": 1797570059
   },
   "windowManager": {
     "enabled": false
