@@ -36,6 +36,9 @@ robocopy "%SyncDir%\Customization\Software\Anytxt\config" "C:\ProgramData\Anytxt
 :docker-desktop
 ::xcopy "%SyncDir%\Customization\Software\docker-desktop\config.json" "C:\Users\%USERNAME%\.docker\" /y
 
+:flclash
+robocopy "%SyncDir%\PSoftware\FlClash\com.follow" "C:\Users\%USERNAME%\AppData\Roaming\com.follow" /MIR /ZB /R:3 /W:5
+
 :gitextension
 xcopy "%SyncDir%\Customization\Software\GitExtensions\.gitconfig" "C:\Users\%USERNAME%\" /y
 
@@ -56,8 +59,8 @@ xcopy "%SyncDir%\Customization\Software\Rayburst\config.json" "C:\Users\%USERNAM
 xcopy "%SyncDir%\Customization\Software\Rayburst\system.json" "C:\Users\%USERNAME%\AppData\Roaming\dev.aninsomniacy.rayburst\" /y
 
 :satelite
-del /s /q "%SoftDir%\Satelite-Portable\data\store.corrupt-*.json"
-xcopy "%SyncDir%\PSoftware\satelite\data\store.json" "%SoftDir%\Satelite-Portable\data\" /y
+::del /s /q "%SoftDir%\Satelite-Portable\data\store.corrupt-*.json"
+::xcopy "%SyncDir%\PSoftware\satelite\data\store.json" "%SoftDir%\Satelite-Portable\data\" /y
 
 :end
 timeout /t 3 /nobreak >nul

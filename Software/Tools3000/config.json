@@ -1,7 +1,7 @@
 {
   "app": {
     "firstSeenUnix": 1796624572,
-    "lastSeenVersion": "1.7.2",
+    "lastSeenVersion": "1.7.17",
     "onboardingCompleted": true
   },
   "capture": {
@@ -50,7 +50,9 @@
       },
       "mosaicType": 0,
       "numberFormat": 0,
+      "numberHideLabel": false,
       "numberShape": 0,
+      "numberSizeScale": 0.0,
       "outlineWidth": 2,
       "shapeBorderColor": "auto",
       "shapeBorderEnabled": true,
@@ -85,6 +87,7 @@
       },
       "textMarkupMode": 0
     },
+    "pinDblClickHintShown": true,
     "pinShowShadow": true
   },
   "clipboard": {
@@ -927,15 +930,17 @@
     }
   },
   "update": {
-    "lastAttemptUnix": 1797819840,
+    "lastAttemptUnix": 1798071607,
+    "lastAttemptVersion": "1.7.17",
     "lastEnvPingMonth": "2026-12",
-    "lastModPingCatalogRev": 4,
+    "lastModPingCatalogRev": 6,
     "lastModPingMonth": "2026-12",
-    "lastPingDay": "2026-12-21",
-    "lastPingDayVersion": "1.7.2",
+    "lastPingDay": "2026-12-24",
+    "lastPingDayVersion": "1.7.17",
     "lastPingMonth": "2026-12",
     "lastPingWeek": "2026-W52",
-    "lastSuccessUnix": 1797819841
+    "lastPrefInsightMonth": "2026-12",
+    "lastSuccessUnix": 1798071608
   },
   "windowManager": {
     "enabled": false

@@ -97,6 +97,9 @@ robocopy "%BackupDir%\bookmarkbackups" "%SyncDir%\Customization\Software\Firefox
 robocopy "%BackupDir%\chrome" "%SyncDir%\Customization\Software\Firefox\chrome" /MIR /ZB /R:3 /W:5
 robocopy "%BackupDir%\..\BackupProfiles" "%SyncDir%\Customization\Software\Firefox\BackupProfiles" /MIR /ZB /R:3 /W:5
 
+:flclash
+robocopy "C:\Users\%USERNAME%\AppData\Roaming\com.follow" "%SyncDir%\PSoftware\FlClash\com.follow" /MIR /ZB /R:3 /W:5
+
 :foobar
 robocopy "%BackupDir%\..\..\..\foobar2000\profile\foobox\config" "%SyncDir%\Customization\Software\foobar2000\profile\foobox\config" /MIR /ZB /R:3 /W:5
 robocopy "%BackupDir%\..\..\..\foobar2000\profile\playlists-v2.0" "%SyncDir%\Customization\Software\foobar2000\profile\playlists-v2.0" /MIR /ZB /R:3 /W:5

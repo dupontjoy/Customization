@@ -35,6 +35,7 @@ start "" "%cd%\Tools3000\Tools3000.exe"
 
 start "" "%cd%\ClashVerge\clash-verge.exe"
 start "" "%cd%\Satelite-Portable\satelite-proxy.exe"
+::start "" "%cd%\FlClash\FlClash.exe"
 
 :capslock
 ::需要获取完整路径才行
